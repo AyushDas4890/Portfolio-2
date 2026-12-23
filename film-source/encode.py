@@ -1,10 +1,10 @@
-"""Step 2 (no arguments): grade the key frames and write the stills.  Step 5 (--film): encode ../film.mp4 from seq/.
-Then add 'd' to cam.json (typical scene depth at every key frame: 1/median(1/depth)) and paste it into <script id="cam"> in ../index.html, and match FIRST, GAP and HOLD there if path.py changed.
+"""Step 2 (no arguments): grade the key frames and write the stills.  Step 5 (--film): encode ../rebuild/film.mp4 from seq/.
+Then add 'd' to cam.json (typical scene depth at every key frame: 1/median(1/depth)) and paste it into <script id="cam"> in ../rebuild/index.html, and match FIRST, GAP and HOLD there if path.py changed.
 Needs ffmpeg, numpy, pillow, scipy, OpenEXR."""
 import glob,os,sys,subprocess
 import numpy as np
 from PIL import Image,ImageFilter
-H=os.path.dirname(os.path.abspath(__file__))+'/'; OUT=os.path.dirname(H[:-1])+'/'
+H=os.path.dirname(os.path.abspath(__file__))+'/'; OUT=os.path.dirname(H[:-1])+'/rebuild/'
 ST=np.array([0x15,0x0B,0x04])/255
 def grade(im):
     a=np.asarray(im.convert('RGB')).astype(np.float32)/255; w,h=im.size

@@ -6,7 +6,7 @@
 <title>Ayush Das, AI/ML Engineer</title>
 <meta name="description" content="AI/ML engineer building LLM, RAG and multi-agent systems, and the interfaces that let people trust them. Walk through six shipped products.">
 <meta name="theme-color" content="#150B04">
-<meta property="og:title" content="Ayush Das, AI/ML Engineer"><meta property="og:description" content="AI/ML engineer building LLM, RAG and multi-agent systems, and the interfaces that let people trust them. Walk through six shipped products."><meta property="og:image" content="https://portfolio-website-zeta-topaz-84.vercel.app/img/hall.webp">
+<meta property="og:title" content="Ayush Das, AI/ML Engineer"><meta property="og:description" content="AI/ML engineer building LLM, RAG and multi-agent systems, and the interfaces that let people trust them. Walk through six shipped products."><meta property="og:type" content="website"><meta property="og:url" content="https://ayush-das-portfolio.pages.dev/"><meta property="og:image" content="https://ayush-das-portfolio.pages.dev/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23311508'/%3E%3Cpath d='M5 13 16 7l11 6M5 20l11-6 11 6' fill='none' stroke='%23E8B48A' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preload" as="image" href="img/plate.webp">
 <style>
@@ -305,6 +305,10 @@ dialog::backdrop{background:rgba(10,5,2,calc(.72*var(--bd,1)))}
 <script src="vendor/ScrollSmoother.min.js"></script>
 <script src="vendor/SplitText.min.js"></script>
 <script src="vendor/anime.umd.min.js"></script>
+<script>/* one lost download must not break the page: try again once, then fall back to the plain version */
+var libs={gsap:'gsap.min',ScrollTrigger:'ScrollTrigger.min',ScrollSmoother:'ScrollSmoother.min',SplitText:'SplitText.min',anime:'anime.umd.min'};
+for(var g in libs)if(!window[g])document.write('<script src="vendor/'+libs[g]+'.js?again"><\/script>')</script>
+<script>for(var g in libs)if(!window[g]){document.head.insertAdjacentHTML('beforeend','<style>#ui,#intro,#over,#s2,#arrows,#dots,#tour,#menu{display:none!important}#track{height:100vh}</style>');throw Error(g+' did not load')}</script>
 <script>
 /* ---------- live sculptures: the moving parts of the hall, drawn with WebGL2 over the film through the film's own camera.
    createSculptures(canvas, 'models/') resolves to { resize(cssW,cssH,dpr), draw({cam,view,time,spin,alpha}), software, stats }.
